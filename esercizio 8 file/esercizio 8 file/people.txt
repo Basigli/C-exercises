@@ -1,0 +1,5 @@
+Basigli;Gabriele;27/01/2001 M
+Gennasi;Mario Giuseppe;29/12/1994 M
+Maria;Giuseppa;12/02/2002 F
+Solco;Sofio Amaretto;03/11/1980 M
+Belloni;Andrea;22/7/2000 F

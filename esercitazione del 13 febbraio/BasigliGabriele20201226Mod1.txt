@@ -1,0 +1,191 @@
+ESERCIZIO 1				SBAGLIATO NON DEL TUTTO +3
+
+#include "stdio.h"
+#include "list.h"
+
+
+
+list testList(list p, list q, int n) {
+	list l1 = emptylist();
+	if (n > 0) {
+		if (empty(p) || empty(q)) {
+			return l1;
+		}
+		else {
+			if (head(p) >= head(q)) {
+				l1 = cons(head(q), l1);
+			}
+			return cons(testList(tail(p), tail(q), n), l1);
+		}
+	}
+	if (n < 0) {
+		if (empty(p) || empty(q)) {
+			return l1;
+		}
+		else {
+			if (head(p) <= head(q)) {
+				l1 = cons(head(q), l1);
+			}
+			return cons(testList(tail(p), tail(q), n), l1);
+		}
+	}
+	return l1;
+}
+
+int main() {
+	list p = emptylist();
+	list q = emptylist();
+	list r1 = emptylist();
+	list r2 = emptylist();
+	list r3 = emptylist();
+
+	p = cons(-1, p);
+	p = cons(0, p);
+	p = cons(5, p);
+
+	q = cons(-1, p);
+	q = cons(4, p);
+	q = cons(3, p);
+
+	r1 = testList(p, q, 3);
+	r2 = testList(p, q, -2);
+	r3 = testList(p, q, 0);
+
+	return 0;
+}
+
+
+ESERCIZIO 2 						CORRETTO +2
+
+-15 ->    	00001111 
+		11110000  +
+		       1
+		--------
+		11110001
+
+11->		00001011
+
+-15 + 11 ->	11110001  +
+		00001011
+		--------
+		11111100
+					
+-4 		11111100
+		00000011  +
+		       1
+		--------
+		00000100       <- 4 
+
+ESERCIZIO 3 
+
+
+La funzione prova viene invocata con i parametri n = 2 vett[rossa]
+
+z = 4
+
+n = 3 
+
+i = 0
+
+while (0 < 3)
+	vett[0] = 'a'
+	i = 1
+while (1 < 3)
+	vett[1] = 'a'
+	i = 2
+while (2 < 3)
+	vett[2] = 'a'
+	i = 3
+vet [aaasa]
+
+return 4	
+
+
+VALORI STAMPATI			SBAGLIATO, STAMPA 
+
+aaasa				aaaa
+4				4
+2				3
+
+MALE MALE MALE MALE MALE MALE!!!!!!
+
+
+ESERCIZIO 4 						CORRETTO +1
+
+La funzione strcmp della libreria delle stringhe compara carattere per carattere due stringhe.
+Se la prima stringa viene prima in ordine lessicografico rispetto alla seconda, la funzione ritorna il valore 1.
+
+Se la seconda stringa viene prima in ordine lessicografico rispetto alla prima, la funzione ritorna il valore -1.
+
+Se le due strighe sono uguali la funzione ritorna 0;
+
+esempio
+
+
+
+int main() {
+	char a[] = "ciao";
+	char b[] = "mondo";
+	int result = 0;
+	result = strcmp(a, b);
+	
+	if (result > 0) {
+		printf("%s viene prima di %s", a, b);
+	}
+	if (result < 0) {
+		printf("%s viene prima di %s", b, a);
+	}
+	if (result == 0) {
+		printf("%s e %s sono uguali", a, b);	
+
+	} 
+
+
+	return 0;
+}
+
+
+Il questo caso il programma stampa a video 
+
+
+ciao viene prima di mondo
+
+
+
+
+TOT = 6 		BOCCIATO!
+
+NON VA BENE
+
+usare più variabili nell'esercizio 1, prestare molta attenzione negli esercizi di analisi del codice.
+
+Da migliorare la conoscenza sulle liste, devi conoscere anche la notazione a puntatori, quindi senza l'utilizzo delle primitive!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

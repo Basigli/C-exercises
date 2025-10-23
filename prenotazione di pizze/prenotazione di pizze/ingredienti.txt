@@ -1,0 +1,6 @@
+pomodoro 1.10
+mozzarella 1.30
+funghi 2.50
+peperoni 2.30
+salsiccia 2.30
+salame_piccante 2.10

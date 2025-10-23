@@ -1,0 +1,9 @@
+secondo 2.35
+primo 2.05
+secondo 2.20
+contorno 0.60
+frutta 0.50
+dolce 3.70
+dolce 3.80
+primo 2.15
+secondo 2.30

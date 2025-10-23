@@ -1,0 +1,10 @@
+Stazione 1 nord@Stazione 1 sud@ 1.10
+Stazione 2 nord@Stazione 2 sud@ 2.20
+Stazione 1 nord@Stazione 2 nord@ 3.40
+Stazione 1 nord@Stazione 2 sud@ 4.30
+Stazione 1 sud@Stazione 2 nord@ 3.40
+Stazione 1 sud@Stazione 2 sud@ 3.40
+Stazione 2 nord@Stazione 1 nord@ 3.40
+Stazione 2 nord@Stazione 1 sud@ 4.30
+Stazione 2 sud@Stazione 1 nord@ 3.40
+Stazione 2 sud@Stazione 1 sud@ 3.40
